@@ -1,0 +1,4 @@
+[project]
+name = "riwiq"
+version = "0.1.0"
+description = "riwiq - gray check for color values, in Python"
